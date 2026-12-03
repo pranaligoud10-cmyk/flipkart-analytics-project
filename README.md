@@ -39,7 +39,16 @@ The Python analysis covers 17 questions across:
 
 ## 6. MySQL Database and SQL Queries
 
-The cleaned data is stored in three MySQL tables: `flipkart_other_products`, `category_catalog` and `seller_performance`. The file `sql/queries.sql` contains 15 queries covering aggregates, filtering, grouping, a subquery, a join, UNION ALL and a view.
+The project uses a MySQL database named `flipkart_db` containing four tables:
+
+1. `flipkart_other_products` – Product details, pricing and ratings.
+2. `category_catalog` – Product categories, brands and product URLs.
+3. `seller_performance` – Seller-wise product performance.
+4. `seller_summary` – Aggregated seller ratings and reviews.
+
+The `sql/schema.sql` file contains the database and table creation scripts.
+
+The `sql/queries.sql` file contains 15 SQL queries covering aggregation, filtering, grouping, subqueries, joins, UNION ALL and views.
 
 ## 7. Streamlit App
 
